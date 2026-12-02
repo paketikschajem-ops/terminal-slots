@@ -228,13 +228,13 @@ def slots():
     print()
     time.sleep(0.4)
 
-    print(f"[{slot1}]", end=" ")
+    console.print(f"[{slot1}]", markup=False, end=" ")
     time.sleep(0.4)
 
-    print(f"[{slot2}]", end=" ")
+    console.print(f"[{slot2}]", markup=False, end=" ")
     time.sleep(0.4)
 
-    print(f"[{slot3}]")
+    console.print(f"[{slot3}]", markup=False)
     time.sleep(0.3)
 
     if slot1 == slot2 == slot3 == "7️⃣":
